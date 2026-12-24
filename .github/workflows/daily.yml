@@ -18,7 +18,7 @@ env:
   PYTHONUNBUFFERED: 1
   ARCHIVE_DIR: archives
   OUTPUT_DIR: output
-  MAX_ARCHIVE_FILES: 5
+  MAX_ARCHIVE_FILES: 1
 
 jobs:
   harvest:
